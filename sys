@@ -1,0 +1,53 @@
+“Build a modern, responsive, and functional web application called SmartTrack – AI IN/OUT Attendance & Progress Monitoring System.
+
+✨ Main Requirements:
+
+Homepage with project introduction and login/signup.
+
+Admin dashboard showing live attendance status, IN/OUT logs, and analytics.
+
+Student dashboard to view attendance records and assignment links.
+
+Real-time webcam and QR scanner integration for IN/OUT attendance.
+
+Automatic time logging (check-in/check-out).
+
+Notification system for absentees or late check-ins.
+
+Integrated AI face recognition for secure attendance.
+
+Clean UI with a dark & light mode toggle.
+
+🛠 Tech Stack to Use:
+
+Frontend: HTML, CSS, JavaScript, React
+
+Backend: Flask or Node.js
+
+Database: SQLite or MySQL
+
+AI & Vision: OpenCV, TensorFlow, face_recognition
+
+QR Integration: html5-qrcode or jsQR
+
+Deployment: Vercel or Render
+
+📊 Additional Features:
+
+Analytics page with charts and graphs (e.g., attendance trends).
+
+Admin can export reports as PDF/Excel.
+
+Role-based login (Admin / Student).
+
+Mobile-friendly responsive layout.
+
+💻 Design:
+
+Minimalistic, professional, with card-based UI.
+
+Use consistent color theme (e.g., blue, white, and gray).
+
+Include icons and clear navigation.
+
+Make sure the code is modular, well-documented, and easy to connect between frontend, backend, and AI modules.
